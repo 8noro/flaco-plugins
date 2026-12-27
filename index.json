@@ -41,6 +41,26 @@
    "sha256": "a31737fddf3aedd5ca8bb76e874fbda8fe0f12cc27e63bacd53c96e5500420b5"
   },
   {
+   "author": "Fr4ncheMG",
+   "author_url": "https://github.com/FrancheGames",
+   "created": "2026-12-26",
+   "updated": "2026-12-26",
+   "about": "# Disco completo\n\n**Escuchá un álbum de punta a punta, sin saltear ni mezclar.**\n\nVersión 1.3 · por [Fr4ncheMG](https://github.com/FrancheGames) · Windows y Linux · FLACo! 3.46 o superior\n\nPara escuchar un disco como fue pensado: tocá **Disco completo** en la página del álbum y dejate llevar.\n\n## Mientras está activo\n- Los temas van en su orden, sin mezcla ni repetición.\n- No se puede cambiar de disco ni elegir otro tema.\n- No se puede adelantar, aunque sí retroceder y pausar.\n- Al siguiente tema solo se pasa en los últimos 15 segundos.\n\n## Características\n- Un indicador arriba muestra por qué tema vas.\n- El botón **Salir** pide confirmación, para que no lo cortes sin querer.\n- Te avisa cuando terminás el disco.\n",
+   "images": [],
+   "os": [
+    "windows",
+    "linux"
+   ],
+   "icon": "icon.svg",
+   "id": "disco-completo",
+   "name": "Disco completo",
+   "version": "1.3",
+   "description": "Escuchá un álbum de punta a punta, sin saltear ni mezclar",
+   "min_app": "3.46",
+   "file": "plugins/disco-completo.flacpl",
+   "sha256": "3da2a5229e484d85dae16cfa53a25503427db030b71b763bde5e6be0b73bf00a"
+  },
+  {
    "author": "Fr4ncheMG, Oron_8",
    "author_url": "https://github.com/FrancheGames",
    "created": "2026-12-26",
