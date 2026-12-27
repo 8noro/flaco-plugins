@@ -4,26 +4,26 @@
 
 ## Qué hace
 
-* **Revisa un álbum o toda la biblioteca** y marca cada tema como auténtico, dudoso o sospechoso.
-* **Muestra el espectrograma** de la canción completa, para que lo veas con tus propios ojos.
-* **Exporta un reporte en .json** con el veredicto, la frecuencia de corte y los datos técnicos de cada tema analizado.
-* **Solo lee tus archivos.** No los modifica ni los borra.
+- **Revisa un álbum o toda la biblioteca** y marca cada tema como auténtico, dudoso o sospechoso.
+- **Muestra el espectrograma** de la canción completa, para que lo veas con tus propios ojos.
+- **Exporta un reporte en .json** con el veredicto, la frecuencia de corte y los datos técnicos de cada tema analizado.
+- **Solo lee tus archivos.** No los modifica ni los borra.
 
 ## Cómo se usa
 
-1. Entrá a un álbum y tocá **¿FLAC real?**
+1. Entrá a un álbum y tocá **¿FLAC real?**, o andá a la sección de artistas y tocá **Escanear todo**.
 2. Mirá el resultado de cada tema.
 3. Tocá un tema para abrir su espectrograma.
 4. Si querés, usá **Revisar toda la biblioteca** o **Exportar JSON**. El reporte se guarda en la carpeta `Downloads`.
 
 ## Los resultados
 
-|Color|Significado|
-|-|-|
-|Verde|Parece auténtico|
-|Amarillo|Dudoso: conviene mirar el espectrograma|
-|Rojo|Probablemente viene de un archivo con pérdida|
-|Gris|No se pudo juzgar|
+| Color | Significado |
+|---|---|
+| 🟢 Verde | Parece auténtico |
+| 🟡 Amarillo | Dudoso: conviene mirar el espectrograma |
+| 🔴 Rojo | Probablemente viene de un archivo con pérdida |
+| ⚪ Gris | No se pudo juzgar |
 
 ## Tené en cuenta
 
@@ -31,9 +31,8 @@ El resultado es una **pista, no una prueba**. Algunas grabaciones viejas o ciert
 
 ## Requisitos
 
-* FLACo! 3.46 o superior
-* Windows o Linux
-* FFmpeg y NumPy
+- FLACo! 3.46 o superior
+- Windows o Linux
+- FFmpeg y NumPy
 
-**Autor:** [Fr4ncheMG](https://github.com/FrancheGames) · **Versión:** 1.1
-
+**Autor:** [Fr4ncheMG](https://github.com/FrancheGames) · **Versión:** 1.3
