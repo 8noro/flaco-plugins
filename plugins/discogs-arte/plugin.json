@@ -1,0 +1,24 @@
+{
+ "name": "Arte desde Discogs",
+ "version": "1.4",
+ "api": 1,
+ "settings": [
+  {
+   "key": "token",
+   "type": "text",
+   "label": "Token de Discogs",
+   "default": "",
+   "help": "discogs.com/settings/developers → Generate new token"
+  }
+ ],
+ "author": "Fr4ncheMG, Oron_8",
+ "author_url": "https://github.com/FrancheGames",
+ "created": "2026-12-26",
+ "updated": "2026-12-26",
+ "description": "Buscá portadas y arte en Discogs",
+ "os": [
+  "windows",
+  "linux"
+ ],
+ "min_app": "3.46"
+}
