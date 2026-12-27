@@ -1,4 +1,4 @@
-# Codek Pack +
+# Codekk +
 
 Plugin para FLACo! Local. Suma 133 formatos de audio a tu biblioteca: ALAC, WMA, DSD, NSF, SPC, XM y muchos más.
 
@@ -12,15 +12,6 @@ Versión 2.1. Windows y Linux. Requiere FLACo! 3.52 o superior.
 * **Reproduce** todo dentro de FLACo!, decodificando al vuelo.
 * **Reconoce** el audio sin pérdida y muestra su frecuencia, canales y bits.
 * **Entiende los chiptunes** con varias canciones: muestra cada una como una pista.
-
-## Instalación
-
-1. Si tenés **Codec Pack** o **Códec ALAC**, desinstalalos: este los reemplaza.
-2. Instalá `codek-pack-plus.flacpl` desde FLACo!.
-3. Cerrá FLACo! del todo (también desde la bandeja) y abrilo de nuevo.
-4. Reescaneá la biblioteca.
-
-No hay nada que configurar.
 
 ## Formatos
 
@@ -214,8 +205,9 @@ Cada archivo NSF, NSFe, GBS, AY, HES, KSS o SAP aparece como un álbum, con una 
 
 ## Licencias
 
-FFmpeg 7.1 (LGPL 2.1), ExaNes (MIT, oron8) con Nuked-OPN2 (LGPL 2.1), libgme (LGPL 2.1) y libopenmpt (BSD-3).
+FFmpeg 7.1 (LGPL 2.1), ExaNes (OCL, oron8) con Nuked-OPN2 (LGPL 2.1), libgme (LGPL 2.1) y libopenmpt (BSD-3).
 
+Este plugin tiene permitido usar la [OCL](https://raw.githubusercontent.com/8noro/flaco-plugins/refs/heads/main/LICENSE)
 ## Solución de problemas
 
 * **No aparecen los temas nuevos:** cerrá FLACo! del todo, abrilo y reescaneá.
