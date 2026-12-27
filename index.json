@@ -61,8 +61,8 @@
    "sha256": "1c78a4fb8c514b1f3b296f6834efd5a181bbf6676300e88441ff08ae7dac785b"
   },
   {
-   "author": "Oron_8",
-   "author_url": "https://github.com/Oron8",
+   "author": "FrancheMG",
+   "author_url": "https://github.com/FrancheGames",
    "created": "2026-12-26",
    "updated": "2026-12-26",
    "about": "Ponele nombre a cada capítulo de un DVD. Solo Windows.\n\nCon el DVD abierto, usá el botón o la tecla N.\n",
@@ -77,7 +77,7 @@
    "description": "Ponele nombre a cada capítulo de un DVD (Windows)",
    "min_app": "3.46",
    "file": "plugins/nombres-capitulos.flacpl",
-   "sha256": "39c85e73f9245c4482dc6be858b3b5b794da224559b6b301d37f22b8ad156ffe"
+   "sha256": "49e9b39c2624f01c0ac27661a1217cea7c9f76a352a26c2b8afc5966e8533bf4"
   }
  ]
 }
