@@ -1,6 +1,26 @@
 {
  "plugins": [
   {
+   "author": "oron8",
+   "author_url": "",
+   "created": "",
+   "updated": "",
+   "about": "",
+   "images": [],
+   "os": [
+    "linux",
+    "windows"
+   ],
+   "icon": "",
+   "id": "codec-pack",
+   "name": "Codec Pack",
+   "version": "1.0",
+   "description": "AIFF, WavPack, APE, WMA, ALAC, TTA, TAK, Shorten, TrueHD, DSD, Musepack, AC-3, DTS, AMR y más, sin ffplay.",
+   "min_app": "3.52",
+   "file": "plugins/codec-pack.flacpl",
+   "sha256": "52c98d8959a89e6f7af41cf7b10b380183d98ba5d9cac8545384a78a24a97c09"
+  },
+  {
    "author": "Fr4ncheMG",
    "author_url": "https://github.com/FrancheGames",
    "created": "2026-12-26",
