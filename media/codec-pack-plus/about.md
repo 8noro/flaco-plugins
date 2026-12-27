@@ -208,6 +208,7 @@ Cada archivo NSF, NSFe, GBS, AY, HES, KSS o SAP aparece como un álbum, con una 
 FFmpeg 7.1 (LGPL 2.1), ExaNes (OCL, oron8) con Nuked-OPN2 (LGPL 2.1), libgme (LGPL 2.1) y libopenmpt (BSD-3).
 
 Este plugin tiene permitido usar la [OCL](https://raw.githubusercontent.com/8noro/flaco-plugins/refs/heads/main/LICENSE)
+
 ## Solución de problemas
 
 * **No aparecen los temas nuevos:** cerrá FLACo! del todo, abrilo y reescaneá.
