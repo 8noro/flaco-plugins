@@ -78,6 +78,26 @@
    "min_app": "3.46",
    "file": "plugins/nombres-capitulos.flacpl",
    "sha256": "49e9b39c2624f01c0ac27661a1217cea7c9f76a352a26c2b8afc5966e8533bf4"
+  },
+  {
+   "author": "Fr4ncheMG",
+   "author_url": "https://github.com/FrancheGames",
+   "created": "2026-12-26",
+   "updated": "2026-12-26",
+   "about": "# Overlay para OBS\n\nPlugin para FLACo! Local. Muestra en OBS el tema que suena y el resultado de la ruleta.\n\nVersión 1.3. Windows y Linux. Requiere FLACo! 3.46 o superior.\n\n## Instalación\n\n1. Instalá `obs-overlay.flacpl` desde FLACo!, o descomprimilo en `plugins/obs-overlay/`.\n2. Cerrá FLACo! del todo (también desde la bandeja) y abrilo de nuevo.\n3. En OBS, agregá una fuente **Navegador** con la URL `http://127.0.0.1:47810`.\n4. Poné un tamaño de 800 x 600. El fondo es transparente.\n\n## Formas\n\n|Forma|Valor|Tamaño orientativo|\n|-|-|-|\n|Píldora|`pildora`|800 x 220|\n|Tarjeta vertical|`tarjeta`|300 x 420|\n|Barra ancha abajo|`barra`|1920 x 130|\n|Tapa con texto encima|`cuadrado`|340 x 340|\n|Vinilo saliendo de la tapa|`sobre`|680 x 240|\n|Solo el vinilo|`vinilo`|300 x 300|\n|Solo texto|`minimo`|600 x 180|\n|Cinta en movimiento|`cinta`|1920 x 60|\n\nLa forma elegida en **Configurar** cambia en vivo. Para fijar una forma en una fuente, o usar varias a la vez, agregá el valor a la URL: `http://127.0.0.1:47810/?forma=tarjeta`. Esa fuente ignora lo que elijas en Configurar.\n\n## Configuración\n\n|Opción|Por defecto|Nota|\n|-|-|-|\n|Puerto|47810|Si lo cambiás, reiniciá FLACo!|\n|Forma|Píldora|Se aplica en vivo|\n|Mostrar también en pausa|Desactivado|Si está apagado, el overlay se esconde al pausar|\n\n## Compatibilidad con el plugin Ruleta\n\nEl overlay funciona solo, pero con **Ruleta de discos** 1.1 o superior también muestra el sorteo en el stream:\n\n1. Mientras gira, el vinilo acelera y aparece \"La ruleta está girando\".\n2. Al frenar, muestra lo que salió, con su tapa.\n3. A los pocos segundos vuelve al tema actual.\n\nNo hay que configurar nada: alcanza con tener los dos instalados y reiniciar FLACo!. Con Ruleta 1.0, el overlay muestra la música pero no el sorteo. La forma \"Solo el vinilo\" muestra el giro y la tapa, sin texto.\n\n## Seguridad\n\nEl plugin abre un servidor propio que solo acepta conexiones desde la misma PC. No sirve si OBS está en otra computadora. Cualquier programa de la PC puede leer desde ahí lo que estás escuchando.\n\n## Archivos\n\n* `plugin.json`: datos y opciones.\n* `main.py`: servidor local.\n* `ui.js`: envía el tema actual.\n* `overlay.html`: lo que se ve en OBS.\n* `icon.svg`: ícono.\n\n## Solución de problemas\n\n* **Se ve en blanco:** reproducí un tema y revisá `flaco.log`; ahí avisa si el puerto estaba ocupado.\n* **No cambia la forma:** quitá `?forma=` de la URL.\n\n",
+   "images": [],
+   "os": [
+    "windows",
+    "linux"
+   ],
+   "icon": "icon.svg",
+   "id": "obs-overlay",
+   "name": "Overlay para OBS",
+   "version": "1.3",
+   "description": "Muestra en OBS lo que suena y el resultado de la ruleta",
+   "min_app": "3.52",
+   "file": "plugins/obs-overlay.flacpl",
+   "sha256": "7c35c74769a3aeca59ec8c392957bd78359b4b87bf23be2f0126a1833c6762ba"
   }
  ]
 }
