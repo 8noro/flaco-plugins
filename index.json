@@ -115,9 +115,29 @@
    "name": "Ruleta de discos",
    "version": "1.2",
    "description": "Girá el vinilo y dejá que elija qué escuchar",
-   "min_app": "3.52",
+   "min_app": "3.46",
    "file": "plugins/ruleta.flacpl",
    "sha256": "cad65a697461f030a4093255970f414ebeafed5b002d2b16639c43636c34b5ed"
+  },
+  {
+   "author": "Fr4ncheMG",
+   "author_url": "https://github.com/FrancheGames",
+   "created": "2026-12-26",
+   "updated": "2026-12-26",
+   "about": "# Trivia\n\n**Adiviná temas y discos de tu biblioteca.**\n\nVersión 1.1 · por [Fr4ncheMG](https://github.com/FrancheGames) · Windows y Linux · FLACo! 3.46 o superior\n\nFLACo! hace sonar un fragmento de tu música y vos elegís cuál es entre hasta cuatro opciones. Son 10 preguntas por partida, y después de cada una ves el tema, el artista y el disco.\n\n## Modos\n\n| Modo | Fragmento |\n|---|---|\n| Adivinar el tema | 10 s |\n| Adivinar el disco | 10 s |\n| Tema, difícil | 3 s |\n| Disco, difícil | 3 s |\n\n## Características\n- Se abre desde el botón **Trivia** de la barra lateral.\n- Podés volver a escuchar el fragmento las veces que quieras.\n- Guarda tu mejor puntaje.\n- Usa solo tu propia biblioteca.\n\n## Requisitos\nAl menos 4 discos en la biblioteca.\n",
+   "images": [],
+   "os": [
+    "windows",
+    "linux"
+   ],
+   "icon": "icon.svg",
+   "id": "trivia",
+   "name": "Trivia",
+   "version": "1.1",
+   "description": "Adiviná temas y discos de tu biblioteca",
+   "min_app": "3.46",
+   "file": "plugins/trivia.flacpl",
+   "sha256": "9b5d415ce888e446fa159952a590eb88b7426bd73f78176fa9b650f7e74ce051"
   }
  ]
 }
