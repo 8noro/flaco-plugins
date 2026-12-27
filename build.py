@@ -15,6 +15,7 @@ for f in sorted((root / "plugins").glob("*.flacpl")):
     extra = {k: m.get(k, "") for k in ("author", "author_url", "created", "updated")}
     extra["about"] = about.read_text("utf-8") if about.exists() else ""
     extra["images"] = sorted(p.name for p in media.glob("*") if p.stem != "icon" and p.suffix.lower() in (".png", ".jpg", ".jpeg", ".webp", ".gif"))
+    extra["os"] = m.get("os", [])
     extra["icon"] = "icon.svg" if (media / "icon.svg").exists() else ""
     out.append({**extra, "id": f.stem, "name": m["name"], "version": m["version"], "description": m.get("description", ""),
                 "min_app": m.get("min_app", "3.36"), "file": f"plugins/{f.name}",
