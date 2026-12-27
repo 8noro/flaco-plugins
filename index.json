@@ -152,11 +152,11 @@
    "icon": "icon.svg",
    "id": "numpad",
    "name": "Numpad",
-   "version": "0.1",
+   "version": "0.2",
    "description": "Tu numpad, tu DJ: cambiá de tema con una tecla o pedilo hablando, sin salir de lo que estás haciendo.",
    "min_app": "3.46",
    "file": "plugins/numpad.flacpl",
-   "sha256": "b9d815572276f7081110b0e637f1bdb4d7c0511ce303802c9d7b56b657e4b40e"
+   "sha256": "50d741877b36ab41f996f9a94efd4b337aac2d80e6f77d1bcc99cb7693018e0e"
   },
   {
    "author": "Fr4ncheMG",
