@@ -18,7 +18,7 @@
    "description": "Suma 133 formatos de audio: ALAC, WMA, DSD, NSF, SPC, XM y más.",
    "min_app": "3.52",
    "file": "plugins/codec-pack-plus.flacpl",
-   "sha256": "ef13c9f6f938d0f56d563c24171748b14d0e5f30701153bf6781440d6e317a9c"
+   "sha256": "63351bcf86a6756ebcb44137bff4b7e390a4067840ee62cc865752e3e913f509"
   },
   {
    "author": "Fr4ncheMG",
