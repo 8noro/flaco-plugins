@@ -139,6 +139,26 @@
    "sha256": "49e9b39c2624f01c0ac27661a1217cea7c9f76a352a26c2b8afc5966e8533bf4"
   },
   {
+   "author": "Oron_8",
+   "author_url": "https://github.com/oron8",
+   "created": "2026-12-27",
+   "updated": "2026-12-27",
+   "about": "# Numpad\n\n**Tu numpad, tu DJ.** Cambiá de tema con una tecla o pedilo hablando, sin salir de lo que estás haciendo.\n\n## Qué hace\n- Play, pausa, anterior, siguiente y volumen desde el numpad o con combinaciones de teclas.\n- Asistente de voz: «poné algo de Charly García», «siguiente», «volumen al 50».\n- Semidisco en pantalla mientras te escucha.\n- Instalación guiada: un botón para preparar todo y apretás una tecla para elegir el numpad.\n\n## Atajos\n- **Ctrl+Alt+P**: play / pausa\n- **Ctrl+Alt+← / →**: anterior / siguiente\n- **Ctrl+Alt+↑ / ↓**: volumen\n- **Ctrl+Alt+Espacio**: hablarle\n\n## Para tener en cuenta\n- Versión 0.1 para Linux y Windows. En Windows todavía falta probarlo en una PC real.\n- La voz baja unos cientos de MB la primera vez.\n- En Windows, usar el numpad hace que no escriba números mientras FLACo! esté abierto.\n\nHecho por [Oron_8](https://github.com/oron8).\n",
+   "images": [],
+   "os": [
+    "linux",
+    "windows"
+   ],
+   "icon": "icon.svg",
+   "id": "numpad",
+   "name": "Numpad",
+   "version": "0.1",
+   "description": "Tu numpad, tu DJ: cambiá de tema con una tecla o pedilo hablando, sin salir de lo que estás haciendo.",
+   "min_app": "3.46",
+   "file": "plugins/numpad.flacpl",
+   "sha256": "b9d815572276f7081110b0e637f1bdb4d7c0511ce303802c9d7b56b657e4b40e"
+  },
+  {
    "author": "Fr4ncheMG",
    "author_url": "https://github.com/FrancheGames",
    "created": "2026-12-26",
