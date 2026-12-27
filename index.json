@@ -54,11 +54,11 @@
    "icon": "icon.svg",
    "id": "discord-rpc",
    "name": "Discord Rich Presence",
-   "version": "1.4",
+   "version": "1.5",
    "description": "Muestra en Discord lo que estás escuchando",
    "min_app": "3.46",
    "file": "plugins/discord-rpc.flacpl",
-   "sha256": "1c78a4fb8c514b1f3b296f6834efd5a181bbf6676300e88441ff08ae7dac785b"
+   "sha256": "6513c5e1fe53629361d522e55d013261aaf0ab80c5f29ad2d71fdc0029755b51"
   },
   {
    "author": "FrancheMG",
