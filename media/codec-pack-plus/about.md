@@ -1,10 +1,10 @@
-# Codekk +
+# Codekk+
 
 Plugin para FLACo! Local. Suma 133 formatos de audio a tu biblioteca: ALAC, WMA, DSD, NSF, SPC, XM y muchos más.
 
 Versión 2.1. Windows y Linux. Requiere FLACo! 3.52 o superior.
 
-¿Tenés discos ripeados en ALAC, grabaciones viejas en WMA, música sacada de juegos o la banda sonora de un cartucho de NES? Con Codek Pack + aparecen en tu biblioteca y suenan como cualquier otro tema, sin convertir nada ni tocar tus archivos.
+¿Tenés discos ripeados en ALAC, grabaciones viejas en WMA, música sacada de juegos o la banda sonora de un cartucho de NES? Con Codekk+ aparecen en tu biblioteca y suenan como cualquier otro tema, sin convertir nada ni tocar tus archivos.
 
 ## Qué hace
 
