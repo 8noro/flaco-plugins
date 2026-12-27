@@ -2,7 +2,7 @@
 
 Plugin para FLACo! Local. Suma 133 formatos de audio a tu biblioteca: ALAC, WMA, DSD, NSF, SPC, XM y muchos más.
 
-Versión 2.0. Windows y Linux. Requiere FLACo! 3.52 o superior.
+Versión 2.1. Windows y Linux. Requiere FLACo! 3.52 o superior.
 
 ¿Tenés discos ripeados en ALAC, grabaciones viejas en WMA, música sacada de juegos o la banda sonora de un cartucho de NES? Con Codek Pack + aparecen en tu biblioteca y suenan como cualquier otro tema, sin convertir nada ni tocar tus archivos.
 
@@ -11,7 +11,7 @@ Versión 2.0. Windows y Linux. Requiere FLACo! 3.52 o superior.
 * **Escanea** los formatos nuevos y los suma a la biblioteca, con título, artista, álbum, año, género y número de pista cuando el archivo los trae.
 * **Reproduce** todo dentro de FLACo!, decodificando al vuelo.
 * **Reconoce** el audio sin pérdida y muestra su frecuencia, canales y bits.
-* **Entiende los chiptunes** con varias canciones: las junta en una sola pista.
+* **Entiende los chiptunes** con varias canciones: muestra cada una como una pista.
 
 ## Instalación
 
@@ -187,11 +187,13 @@ No hay nada que configurar.
 |STP|SoundTracker Pro II|
 |SFX|SoundFX, de Amiga|
 
-## Chiptunes y archivos con varias canciones
+## Juegos con varias canciones
 
-* Un archivo con varias canciones (NSF, GBS y similares) es una sola pista con todas seguidas.
+Cada archivo NSF, NSFe, GBS, AY, HES, KSS o SAP aparece como un álbum, con una pista por canción (“Canción 01”, “Canción 02”…). Podés saltar entre ellas, repetirlas o sumarlas a una lista.
+
 * Los efectos de sonido de menos de 5 s se saltean.
 * Las canciones en bucle suenan dos vueltas y se apagan, con un tope de 5 minutos cada una.
+* Entran hasta 2 horas de música por archivo.
 * La primera vez se miden las canciones, así que el escaneo tarda un poco más. El resultado queda guardado.
 
 ## Compatibilidad
@@ -217,5 +219,5 @@ FFmpeg 7.1 (LGPL 2.1), ExaNes (MIT, oron8) con Nuked-OPN2 (LGPL 2.1), libgme (LG
 ## Solución de problemas
 
 * **No aparecen los temas nuevos:** cerrá FLACo! del todo, abrilo y reescaneá.
-* **Un archivo no suena:** revisá `flaco.log`; ahí figura cuál no se pudo leer y por qué.
+* **Un archivo no suena:** abrí FLACo! desde la terminal; ahí figura cuál no se pudo leer y por qué.
 * **El plugin no carga:** fijate que Codec Pack y Códec ALAC estén desinstalados.
