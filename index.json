@@ -1,6 +1,26 @@
 {
  "plugins": [
   {
+   "author": "Fr4ncheMG",
+   "author_url": "https://github.com/FrancheGames",
+   "created": "2026-12-26",
+   "updated": "2026-12-26",
+   "about": "# Detector de FLAC falsos\n\n**¿Ese FLAC es de verdad?** Revisá tu biblioteca y encontrá los archivos sin pérdida que parecen venir de un MP3 o AAC.\n\n## Qué hace\n\n* **Revisa un álbum o toda la biblioteca** y marca cada tema como auténtico, dudoso o sospechoso.\n* **Muestra el espectrograma** de la canción completa, para que lo veas con tus propios ojos.\n* **Exporta un reporte en .json** con el veredicto, la frecuencia de corte y los datos técnicos de cada tema analizado.\n* **Solo lee tus archivos.** No los modifica ni los borra.\n\n## Cómo se usa\n\n1. Entrá a un álbum y tocá **¿FLAC real?**\n2. Mirá el resultado de cada tema.\n3. Tocá un tema para abrir su espectrograma.\n4. Si querés, usá **Revisar toda la biblioteca** o **Exportar JSON**. El reporte se guarda en la carpeta `Downloads`.\n\n## Los resultados\n\n|Color|Significado|\n|-|-|\n|Verde|Parece auténtico|\n|Amarillo|Dudoso: conviene mirar el espectrograma|\n|Rojo|Probablemente viene de un archivo con pérdida|\n|Gris|No se pudo juzgar|\n\n## Tené en cuenta\n\nEl resultado es una **pista, no una prueba**. Algunas grabaciones viejas o ciertos másters ya vienen con los agudos cortados, y algunos MP3 o AAC pueden pasar sin ser detectados.\n\n## Requisitos\n\n* FLACo! 3.46 o superior\n* Windows o Linux\n* FFmpeg y NumPy\n\n**Autor:** [Fr4ncheMG](https://github.com/FrancheGames) · **Versión:** 1.1\n\n",
+   "images": [],
+   "os": [
+    "windows",
+    "linux"
+   ],
+   "icon": "icon.svg",
+   "id": "detector-flac",
+   "name": "Detector de FLAC falsos",
+   "version": "1.1",
+   "description": "Mira el espectro de tus archivos sin pérdida y marca los que parecen venir de un MP3",
+   "min_app": "3.46",
+   "file": "plugins/detector-flac.flacpl",
+   "sha256": "075df41be9bb4bc36d9bb8d6e716c47cf19d8dfce557c784ac4384eadbd846db"
+  },
+  {
    "author": "Fr4ncheMG, Oron_8",
    "author_url": "https://github.com/FrancheGames",
    "created": "2026-12-26",
