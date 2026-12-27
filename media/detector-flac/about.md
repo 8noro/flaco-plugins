@@ -5,6 +5,9 @@
 ## Qué hace
 
 - **Revisa un álbum o toda la biblioteca** y marca cada tema como auténtico, dudoso o sospechoso.
+- **Indica cuán constante es el corte** a lo largo del tema, para evitar falsas alarmas.
+- **Detecta 24 bits inflados** desde 16.
+- **Recuerda lo ya analizado:** volver a escanear es mucho más rápido.
 - **Muestra el espectrograma** de la canción completa, para que lo veas con tus propios ojos.
 - **Exporta un reporte en .json** con el veredicto, la frecuencia de corte y los datos técnicos de cada tema analizado.
 - **Solo lee tus archivos.** No los modifica ni los borra.
@@ -35,4 +38,4 @@ El resultado es una **pista, no una prueba**. Algunas grabaciones viejas o ciert
 - Windows o Linux
 - FFmpeg y NumPy
 
-**Autor:** [Fr4ncheMG](https://github.com/FrancheGames) · **Versión:** 1.3
+**Autor:** [Fr4ncheMG](https://github.com/FrancheGames) · **Versión:** 1.4
