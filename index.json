@@ -173,11 +173,11 @@
    "icon": "icon.svg",
    "id": "ruleta",
    "name": "Ruleta de discos",
-   "version": "1.3",
+   "version": "1.4",
    "description": "Girá el vinilo y dejá que elija qué escuchar",
    "min_app": "3.52",
    "file": "plugins/ruleta.flacpl",
-   "sha256": "03fb78d3b9b210bd775cdf5e3c324185f2cf3691f27a7b12eb1547b88226462b"
+   "sha256": "8b1620368ef2d46a4df2c147f9407995f5cd98fefe24e9dbc6cf30ef71b2a42f"
   },
   {
    "author": "Fr4ncheMG",
