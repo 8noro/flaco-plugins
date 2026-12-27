@@ -33,6 +33,11 @@ def string_list(value):
 out = []
 for f in sorted((root / "plugins").glob("*.flacpl")):
     with zipfile.ZipFile(f) as z:
+        if "plugin.json" not in z.namelist():
+            found = [n for n in z.namelist() if n.endswith("plugin.json")]
+            raise SystemExit(f"{f.name}: no tiene plugin.json en la raíz del zip. " +
+                             (f"Está en {found[0]}: comprimí el contenido de la carpeta, no la carpeta."
+                              if found else "No está en ningún lado del archivo."))
         m = json.loads(z.read("plugin.json").decode("utf-8-sig"))
     media = root / "media" / f.stem
     about = media / "about.md"
