@@ -20,10 +20,10 @@
 
 | Color | Significado |
 |---|---|
-| 🟢 Verde | Parece auténtico |
-| 🟡 Amarillo | Dudoso: conviene mirar el espectrograma |
-| 🔴 Rojo | Probablemente viene de un archivo con pérdida |
-| ⚪ Gris | No se pudo juzgar |
+|  Verde | Parece auténtico |
+|  Amarillo | Dudoso: conviene mirar el espectrograma |
+|  Rojo | Probablemente viene de un archivo con pérdida |
+|  Gris | No se pudo juzgar |
 
 ## Tené en cuenta
 
