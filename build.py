@@ -6,16 +6,40 @@ import zipfile
 from pathlib import Path
 
 root = Path(__file__).resolve().parent
+
+
+def text_or_list(value):
+    """Keep metadata arrays intact and never turn scalar text into a list."""
+    if isinstance(value, list):
+        return [str(item).strip() for item in value if isinstance(item, (str, int, float)) and str(item).strip()]
+    if value is None:
+        return ""
+    return str(value)
+
+
+def string_list(value):
+    """Return a clean list of strings for fields such as os."""
+    if isinstance(value, (list, tuple)):
+        return list(dict.fromkeys(
+            str(item).strip()
+            for item in value
+            if isinstance(item, (str, int, float)) and str(item).strip()
+        ))
+    if isinstance(value, str) and value.strip():
+        return [value.strip()]
+    return []
+
+
 out = []
 for f in sorted((root / "plugins").glob("*.flacpl")):
     with zipfile.ZipFile(f) as z:
         m = json.loads(z.read("plugin.json").decode("utf-8-sig"))
     media = root / "media" / f.stem
     about = media / "about.md"
-    extra = {k: m.get(k, "") for k in ("author", "author_url", "created", "updated")}
+    extra = {k: text_or_list(m.get(k, "")) for k in ("author", "author_url", "created", "updated")}
     extra["about"] = about.read_text("utf-8") if about.exists() else ""
     extra["images"] = sorted(p.name for p in media.glob("*") if p.stem != "icon" and p.suffix.lower() in (".png", ".jpg", ".jpeg", ".webp", ".gif"))
-    extra["os"] = m.get("os", [])
+    extra["os"] = string_list(m.get("os", []))
     extra["icon"] = "icon.svg" if (media / "icon.svg").exists() else ""
     out.append({**extra, "id": f.stem, "name": m["name"], "version": m["version"], "description": m.get("description", ""),
                 "min_app": m.get("min_app", "3.36"), "file": f"plugins/{f.name}",
