@@ -98,6 +98,26 @@
    "min_app": "3.52",
    "file": "plugins/obs-overlay.flacpl",
    "sha256": "7c35c74769a3aeca59ec8c392957bd78359b4b87bf23be2f0126a1833c6762ba"
+  },
+  {
+   "author": "Fr4ncheMG",
+   "author_url": "https://github.com/FrancheGames",
+   "created": "2026-12-26",
+   "updated": "2026-12-26",
+   "about": "# Ruleta de discos\n\nPlugin para FLACo! Local. Girás un vinilo y él elige qué escuchar.\n\nVersión 1.2. Windows y Linux. Requiere FLACo! 3.46 o superior.\n\n## Instalación\n\n1. Instalá `ruleta.flacpl` desde FLACo!, o descomprimilo en `plugins/ruleta/`.\n2. Cerrá FLACo! del todo (también desde la bandeja) y abrilo de nuevo.\n3. Aparece el botón **Ruleta** en la barra lateral.\n\n## Modos\n\n| Modo | Resultado |\n|---|---|\n| Artistas | Un artista; se reproducen sus temas |\n| Discos | Un álbum entero |\n| Toda la biblioteca | Un tema: primero se sortea el disco y después la canción |\n| Varios artistas | Un álbum de los artistas que marques |\n\n## Uso\n\n1. Elegí un modo.\n2. Apretá **Girar**.\n3. Apretá **Reproducir** o **Girar de nuevo**.\n\nRecuerda el último modo y los artistas marcados, y evita repetir el resultado anterior.\n\n## Detalles\n\n- Toma hasta 5000 discos.\n- En \"Toda la biblioteca\", un tema de un disco corto tiene más chances que uno de un disco largo.\n- Si tenés instalado **Overlay para OBS**, el sorteo también se ve en el stream.\n\n## Archivos\n\n- `plugin.json`: datos del plugin.\n- `ui.js`: toda la lógica y la interfaz.\n- `icon.svg`: ícono.\n\n## Solución de problemas\n\nSi el botón no aparece o no suena nada, revisá `flaco.log`.\n",
+   "images": [],
+   "os": [
+    "windows",
+    "linux"
+   ],
+   "icon": "icon.svg",
+   "id": "ruleta",
+   "name": "Ruleta de discos",
+   "version": "1.2",
+   "description": "Girá el vinilo y dejá que elija qué escuchar",
+   "min_app": "3.46",
+   "file": "plugins/ruleta.flacpl",
+   "sha256": "cad65a697461f030a4093255970f414ebeafed5b002d2b16639c43636c34b5ed"
   }
  ]
 }
