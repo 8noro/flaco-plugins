@@ -1,7 +1,7 @@
 {
  "plugins": [
   {
-   "author": "Fr4ncheMG",
+   "author": "Fr4ncheMG, Oron_8",
    "author_url": "https://github.com/FrancheGames",
    "created": "2026-12-26",
    "updated": "2026-12-26",
@@ -14,11 +14,11 @@
    "icon": "icon.svg",
    "id": "discogs-arte",
    "name": "Arte desde Discogs",
-   "version": "1.5",
+   "version": "1.4",
    "description": "Buscá portadas y arte en Discogs",
    "min_app": "3.46",
    "file": "plugins/discogs-arte.flacpl",
-   "sha256": "e97eb240a4a6e03e71845becb982ef36a1617f48de13855ca8169ac83cd1495d"
+   "sha256": "56ff5c0c516e407eadcb682260a9a0eb28d6082ac0c4b6fef0c4d046a8a6dd51"
   },
   {
    "author": "Oron_8",
