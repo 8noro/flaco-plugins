@@ -135,7 +135,7 @@
    "name": "Ruleta de discos",
    "version": "1.2",
    "description": "Girá el vinilo y dejá que elija qué escuchar",
-   "min_app": "3.52",
+   "min_app": "3.46",
    "file": "plugins/ruleta.flacpl",
    "sha256": "cad65a697461f030a4093255970f414ebeafed5b002d2b16639c43636c34b5ed"
   }
