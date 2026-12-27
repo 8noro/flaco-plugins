@@ -7,13 +7,14 @@
    "updated": "2026-12-26",
    "about": "Buscá la edición de tu disco en Discogs y usá sus fotos como arte del vinilo.\n\n- Portada, contraportada, fundas y galleta\n- Acepta el enlace de un release o master\n\n## Para empezar\nPoné tu token de Discogs en Plugins, Configurar. Después abrí el visor 3D de un álbum y tocá Discogs.\n",
    "images": [],
+   "icon": "icon.svg",
    "id": "discogs-arte",
    "name": "Arte desde Discogs",
-   "version": "1.2",
+   "version": "1.3",
    "description": "Buscá portadas y arte en Discogs",
    "min_app": "3.36",
    "file": "plugins/discogs-arte.flacpl",
-   "sha256": "d8352063f84bdb87893830ea08d9dc38f70304e18ee99fa0102510e94d3c4c67"
+   "sha256": "a33311b7b32ed7f8b29d29ed5b5e9aa9bedb692bf8725b4d89635b9d1f583557"
   },
   {
    "author": "Oron_8",
@@ -22,13 +23,14 @@
    "updated": "2026-12-26",
    "about": "Muestra en tu perfil de Discord lo que estás escuchando.\n\n- Elegís qué dice cada línea\n- Portada, progreso y botón opcional\n\n## Para empezar\nPegá tu Application ID en Plugins, Configurar. Discord tiene que estar abierto.\n",
    "images": [],
+   "icon": "icon.svg",
    "id": "discord-rpc",
    "name": "Discord Rich Presence",
-   "version": "1.1",
+   "version": "1.2",
    "description": "Muestra en Discord lo que estás escuchando",
    "min_app": "3.36",
    "file": "plugins/discord-rpc.flacpl",
-   "sha256": "d0a085c7efdd9dabe98d9d846497860c174c3c6b088f58d74ad89b96671dea47"
+   "sha256": "f39df828332142ecd0e8eaa6e232d3e32358aa7fb59ab90c83ca4aac73515b11"
   },
   {
    "author": "Oron_8",
@@ -37,13 +39,14 @@
    "updated": "2026-12-26",
    "about": "Ponele nombre a cada capítulo de un DVD. Solo Windows.\n\nCon el DVD abierto, usá el botón o la tecla N.\n",
    "images": [],
+   "icon": "icon.svg",
    "id": "nombres-capitulos",
    "name": "Nombres de capítulos",
-   "version": "1.1",
+   "version": "1.2",
    "description": "Ponele nombre a cada capítulo de un DVD (Windows)",
    "min_app": "3.36",
    "file": "plugins/nombres-capitulos.flacpl",
-   "sha256": "421d60d9eb00b34a99a552c99530eb1b097354412ec1cc3a8b1c7d7d03ce56b6"
+   "sha256": "d073e1b43f3009628f801ec7b5f78a8b79775cc1b477279fd81c6f6dcd6e5dd1"
   }
  ]
 }
