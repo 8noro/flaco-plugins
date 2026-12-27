@@ -81,7 +81,27 @@
    "sha256": "092d9a99f076ab21862bfb8888fdd6cf19f2e2a077f9f50f74324d5a04ec7067"
   },
   {
-   "author": "FrancheMG",
+   "author": "Fr4ncheMG",
+   "author_url": "https://github.com/FrancheGames",
+   "created": "2026-12-27",
+   "updated": "2026-12-27",
+   "about": "# FLACo! +\n\nJuegos, formas de redescubrir tu música y un detector de FLACs falsos, todo en un solo plugin.\n\n**Versión:** 3.17 · **Autor:** [Fr4ncheMG](https://github.com/FrancheGames) · **Sistemas:** Windows y Linux · **FLACo!:** 3.52 o superior\n\n## Qué incluye\n\n- **Disco del día**\n- **Adiviná la portada**\n- **Ruleta**\n- **Trivia** con fragmentos de tu biblioteca\n- **Mundial de discos**\n- **Temporizador**\n- **Disco completo**\n- **Búsqueda** sin importar tildes ni mayúsculas\n- **Detector de FLACs falsos**\n\n## Detector de FLACs falsos\n\nBusca en el espectro el corte que dejan los formatos con pérdida, como MP3 y AAC. Es una pista fuerte, no una prueba.\n\n- Revisa un disco o toda la biblioteca.\n- Clasifica cada tema como auténtico, dudoso o sospechoso.\n- Muestra el espectrograma de cada tema.\n- Exporta un reporte detallado en JSON.\n- Muestra un vinilo con el arte del disco que se está analizando.\n\nNecesita `numpy`.\n",
+   "images": [],
+   "os": [
+    "windows",
+    "linux"
+   ],
+   "icon": "icon.svg",
+   "id": "flaco-plus",
+   "name": "FLACo! +",
+   "version": "3.17",
+   "description": "Disco del día, adiviná la portada, ruleta, trivia, mundial de discos, temporizador, disco completo y detector de FLAC falsos en un solo plugin",
+   "min_app": "3.52",
+   "file": "plugins/flaco-plus.flacpl",
+   "sha256": "709e4ca60c6ef16260ee81f3265d0f909858bfec670dbf1125508dcd21c13bae"
+  },
+  {
+   "author": "Fr4ncheMG",
    "author_url": "https://github.com/FrancheGames",
    "created": "2026-12-26",
    "updated": "2026-12-26",
