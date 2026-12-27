@@ -2,15 +2,15 @@
 
 Plugin para FLACo! Local: un visualizador 3D de estrellas y planetas que se mueve con la música y reacciona a la letra.
 
-| | |
-|---|---|
-| Archivo | `espacio.flacpl` |
-| Versión | 3.0 |
-| API de plugins | 1 |
-| Versión mínima de la app | FLACo! Local 3.52 |
-| Sistemas | Windows y Linux |
-| Autor | [Fr4ncheMG](https://github.com/FrancheGames) |
-| Fecha | 27 de diciembre de 2026 |
+|||
+|-|-|
+|Archivo|`espacio.flacpl`|
+|Versión|3.0|
+|API de plugins|1|
+|Versión mínima de la app|FLACo! Local 3.52|
+|Sistemas|Windows y Linux|
+|Autor|[Fr4ncheMG](https://github.com/FrancheGames)|
+|Fecha|27 de diciembre de 2026|
 
 ## Instalación
 
@@ -30,10 +30,10 @@ Para salir del modo, elegí otro visualizador o usá las flechas arriba y abajo.
 
 Muestra el Sol, nueve cuerpos en órbita (ocho planetas y la Luna, que aquí acompaña a la Tierra), lunas, un cinturón de asteroides, estrellas y una galaxia.
 
-| Acción | Efecto |
-|---|---|
-| Arrastrar | Gira la cámara |
-| Rueda del mouse | Acerca o aleja |
+|Acción|Efecto|
+|-|-|
+|Arrastrar|Gira la cámara|
+|Rueda del mouse|Acerca o aleja|
 
 ### Viaje espacial
 
@@ -41,11 +41,11 @@ Un viaje sin fin entre rocas, planetas, anillos de luz y polvo estelar. No tiene
 
 ## Reacción a la música
 
-- **Volumen:** cambia la velocidad, el brillo y la intensidad de la nebulosa.
-- **Notas y golpes:** detecta cada nota o golpe nuevo, sobre todo en la melodía, aunque haya un fondo constante.
-- **Graves:** agrandan el Sol y marcan los pulsos.
-- **Tempo:** usa el BPM del tema; si no lo tiene, lo estima con los golpes de graves.
-- **Color:** parte del color más vivo de la tapa (violeta si es en blanco y negro) y cambia cuando detecta una nueva sección del tema.
+* **Volumen:** cambia la velocidad, el brillo y la intensidad de la nebulosa.
+* **Notas y golpes:** detecta cada nota o golpe nuevo, sobre todo en la melodía, aunque haya un fondo constante.
+* **Graves:** agrandan el Sol y marcan los pulsos.
+* **Tempo:** usa el BPM del tema; si no lo tiene, lo estima con los golpes de graves.
+* **Color:** parte del color más vivo de la tapa (violeta si es en blanco y negro) y cambia cuando detecta una nueva sección del tema.
 
 Usa el análisis de audio de la app. Si no está disponible, escucha directamente lo que se está reproduciendo, sin modificar la salida de sonido.
 
@@ -57,20 +57,20 @@ Si está instalado el plugin **Codekk +**, Espacio analiza con su mismo decodifi
 
 Requiere letras **TTML sincronizadas**. Las palabras aparecen en 3D a medida que se cantan.
 
-| Si se canta… | Pasa esto |
-|---|---|
-| Un color (rojo, *blue*, dorado, turquesa, etc.) | La escena se tiñe de ese color durante 3 segundos |
-| Un planeta, «Sol» o «Luna» (en español o inglés) | El astro crece o se acerca y explota en bloques |
-| «Planeta» o *planet* | Explota un cuerpo al azar (nunca el Sol) |
-| El nombre del álbum (tres letras o más) | Aparece la tapa en 3D y explota con sus colores |
+|Si se canta…|Pasa esto|
+|-|-|
+|Un color (rojo, *blue*, dorado, turquesa, etc.)|La escena se tiñe de ese color durante 3 segundos|
+|Un planeta, «Sol» o «Luna» (en español o inglés)|El astro crece o se acerca y explota en bloques|
+|«Planeta» o *planet*|Explota un cuerpo al azar (nunca el Sol)|
+|El nombre del álbum (tres letras o más)|Aparece la tapa en 3D y explota con sus colores|
 
 En el sistema solar, cada astro que explota vuelve a los 6 segundos. Las explosiones sacuden el panel.
 
 ## Configuración
 
-| Opción | Clave | Por defecto | Qué hace |
-|---|---|---|---|
-| Modo experimental: oraciones completas | `oraciones` | Desactivado | En letras sincronizadas solo por oración, muestra la frase entera y quieta. Se aplica desde el próximo tema. |
+|Opción|Clave|Por defecto|Qué hace|
+|-|-|-|-|
+|Modo experimental: oraciones completas|`oraciones`|Desactivado|En letras sincronizadas solo por oración, muestra la frase entera y quieta. Se aplica desde el próximo tema.|
 
 ## Accesibilidad
 
@@ -88,12 +88,13 @@ espacio.flacpl
 └── icon.svg            Ícono
 ```
 
-- `main.py` sirve three.js desde `/_plugins/espacio/three.js` y suma el análisis de Codekk + al de la app.
-- `ui.js` detecta el panel `#viz` y le agrega sus botones, sin modificar el código de la app.
-- Consulta `/_plugins/espacio/settings`, `/_local/api/viz/…`, `/api/lyrics/…` y `/api/cover/album/…`.
-- El análisis de audio usa 48 bandas.
-- El modo elegido se guarda en `localStorage`, con la clave `sp-viz`.
+* `main.py` sirve three.js desde `/\_plugins/espacio/three.js` y suma el análisis de Codekk + al de la app.
+* `ui.js` detecta el panel `#viz` y le agrega sus botones, sin modificar el código de la app.
+* Consulta `/\_plugins/espacio/settings`, `/\_local/api/viz/…`, `/api/lyrics/…` y `/api/cover/album/…`.
+* El análisis de audio usa 48 bandas.
+* El modo elegido se guarda en `localStorage`, con la clave `sp-viz`.
 
 ## Licencias
 
 three.js se distribuye bajo licencia MIT. El paquete no indica una licencia para el código propio del plugin.
+
