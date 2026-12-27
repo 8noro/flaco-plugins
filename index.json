@@ -1,31 +1,49 @@
 {
  "plugins": [
   {
+   "author": "Oron_8",
+   "author_url": "https://github.com/Oron8",
+   "created": "2026-12-26",
+   "updated": "2026-12-26",
+   "about": "Buscá la edición de tu disco en Discogs y usá sus fotos como arte del vinilo.\n\n- Portada, contraportada, fundas y galleta\n- Acepta el enlace de un release o master\n\n## Para empezar\nPoné tu token de Discogs en Plugins, Configurar. Después abrí el visor 3D de un álbum y tocá Discogs.\n",
+   "images": [],
    "id": "discogs-arte",
    "name": "Arte desde Discogs",
-   "version": "1.0",
+   "version": "1.2",
    "description": "Buscá portadas y arte en Discogs",
    "min_app": "3.36",
    "file": "plugins/discogs-arte.flacpl",
-   "sha256": "af8a3984d4a65abdb386022c9244852c90482969d9fa67e302861bb45e98a610"
+   "sha256": "d8352063f84bdb87893830ea08d9dc38f70304e18ee99fa0102510e94d3c4c67"
   },
   {
+   "author": "Oron_8",
+   "author_url": "https://github.com/Oron8",
+   "created": "2026-12-26",
+   "updated": "2026-12-26",
+   "about": "Muestra en tu perfil de Discord lo que estás escuchando.\n\n- Elegís qué dice cada línea\n- Portada, progreso y botón opcional\n\n## Para empezar\nPegá tu Application ID en Plugins, Configurar. Discord tiene que estar abierto.\n",
+   "images": [],
    "id": "discord-rpc",
    "name": "Discord Rich Presence",
-   "version": "1.0",
+   "version": "1.1",
    "description": "Muestra en Discord lo que estás escuchando",
    "min_app": "3.36",
    "file": "plugins/discord-rpc.flacpl",
-   "sha256": "815fedbd312d38e407ff4d6fe22c8917b36896f3c9effae0df988f175bda4f81"
+   "sha256": "d0a085c7efdd9dabe98d9d846497860c174c3c6b088f58d74ad89b96671dea47"
   },
   {
+   "author": "Oron_8",
+   "author_url": "https://github.com/Oron8",
+   "created": "2026-12-26",
+   "updated": "2026-12-26",
+   "about": "Ponele nombre a cada capítulo de un DVD. Solo Windows.\n\nCon el DVD abierto, usá el botón o la tecla N.\n",
+   "images": [],
    "id": "nombres-capitulos",
    "name": "Nombres de capítulos",
-   "version": "1.0",
+   "version": "1.1",
    "description": "Ponele nombre a cada capítulo de un DVD (Windows)",
    "min_app": "3.36",
    "file": "plugins/nombres-capitulos.flacpl",
-   "sha256": "7fbc4c26fdc67eb3c1636ef6b80c07dd0d2ae2a43a458a295d84131c7ef87854"
+   "sha256": "421d60d9eb00b34a99a552c99530eb1b097354412ec1cc3a8b1c7d7d03ce56b6"
   }
  ]
 }
