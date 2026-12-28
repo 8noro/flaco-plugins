@@ -9,7 +9,7 @@ Mejores letras animadas para FLACo! Local.
 - **Sílaba por sílaba**, y letra por letra en palabras cortas sostenidas.
 - **Duetos, coros y pausas**, con puntitos animados en los silencios largos.
 - **Fondo en movimiento** y color de la letra según la tapa.
-- **Portada animada** (WebM en loop) en pantalla completa.
+- **Portada animada** en pantalla completa.
 - **Panel lateral**, con la misma letra animada.
 - **Créditos** de autores, si el TTML los trae.
 
