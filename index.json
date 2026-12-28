@@ -16,7 +16,7 @@
    "name": "Codekk+",
    "version": "2.3",
    "description": "Suma 133 formatos de audio: ALAC, WMA, DSD, NSF, SPC, XM y más.",
-   "min_app": "3.52",
+   "min_app": "3.71",
    "file": "plugins/codec-pack-plus.flacpl",
    "sha256": "0413584a9b804b5a2df7386f81879cfa5348358c9d56b3b2c8dc3dac0d1ae106"
   },
