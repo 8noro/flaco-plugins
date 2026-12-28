@@ -74,11 +74,11 @@
    "icon": "icon.svg",
    "id": "espacio",
    "name": "Espacio",
-   "version": "3.0",
+   "version": "3.1",
    "description": "Visualizador de estrellas y planetas que se mueve con tu música · Stars and planets visualizer that moves with your music",
    "min_app": "3.52",
    "file": "plugins/espacio.flacpl",
-   "sha256": "092d9a99f076ab21862bfb8888fdd6cf19f2e2a077f9f50f74324d5a04ec7067"
+   "sha256": "6d22643795ea3adcf50a49d1bdfb96ffa42214d725b191f733f1d426465ff0a0"
   },
   {
    "author": "Fr4ncheMG",
