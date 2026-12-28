@@ -15,3 +15,7 @@ python3 editar.py numpad --nombre "Numpad" --autor Oron_8 --os linux,windows
 python3 editar.py numpad --set 'links=[{"label":"GitHub","url":"https://github.com/oron8"}]'
 python3 editar.py --help
 ```
+
+## Temas y plugins nativos
+
+Los temas van en `plugins/` igual que los plugins, con `"type": "theme"` en `plugin.json`. `build.py` copia al índice el tipo, los colores (para la vista previa) y, si traen parte nativa, los sistemas para los que hay binario. Piden FLACo! Local 3.73.

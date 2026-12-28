@@ -46,6 +46,15 @@ for f in sorted((root / "plugins").glob("*.flacpl")):
     extra["images"] = sorted(p.name for p in media.glob("*") if p.stem != "icon" and p.suffix.lower() in (".png", ".jpg", ".jpeg", ".webp", ".gif"))
     extra["os"] = string_list(m.get("os", []))
     extra["icon"] = "icon.svg" if (media / "icon.svg").exists() else ""
+    if m.get("type") == "theme":             # temas: la tienda dibuja la vista previa con estos colores
+        extra.update(type="theme", base=m.get("base", "dark"), colors=m.get("colors", {}))
+    if m.get("native"):                      # parte nativa (Rust): qué binarios trae
+        with zipfile.ZipFile(f) as z:
+            built = sorted({n.split("/")[1] for n in z.namelist()
+                            if n.startswith("bin/") and n.count("/") == 2 and Path(n).stem == m["native"]})
+        if not built:
+            raise SystemExit(f'{f.name}: dice "native" pero no trae ningún binario en bin/<sistema>-<procesador>/')
+        extra.update(native=str(m["native"]), platforms=built)
     out.append({**extra, "id": f.stem, "name": m["name"], "version": m["version"], "description": m.get("description", ""),
                 "min_app": m.get("min_app", "3.36"), "file": f"plugins/{f.name}",
                 "sha256": hashlib.sha256(f.read_bytes()).hexdigest()})
