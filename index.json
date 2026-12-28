@@ -24,7 +24,7 @@
    "author": "Fr4ncheMG",
    "author_url": "https://github.com/FrancheGames",
    "created": "2026-12-26",
-   "updated": "2026-12-27",
+   "updated": "2026-12-28",
    "about": "Buscá la edición de tu disco en Discogs y usá sus fotos como arte del vinilo.\n\n- Portada, contraportada, fundas y galleta\n- Acepta el enlace de un release o master\n\n## Para empezar\nPoné tu token de Discogs en Plugins, Configurar. Después abrí el visor 3D de un álbum y tocá Discogs.\n",
    "images": [],
    "os": [
@@ -38,7 +38,7 @@
    "description": "Buscá portadas y arte en Discogs",
    "min_app": "3.46",
    "file": "plugins/discogs-arte.flacpl",
-   "sha256": "268c2928ab7790ab91a30a6e720df423136b6dd07571cf1f8aab392b9f65249b"
+   "sha256": "55342bc263b38aac7d0fb68935afc14aeaae224615c255e79ff39cd9cc699c22"
   },
   {
    "author": "Oron_8",
